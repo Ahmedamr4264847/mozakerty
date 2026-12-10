@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<script>document.documentElement.className+=" js";</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قهوة العمدة — قهوة بلدي في وسط البلد</title>
+<meta name="description" content="قهوة العمدة، مقهى بلدي في وسط البلد من 1962. قهوة تركي على الرملة، فطير مشلتت، وسحلب بالمكسرات. مفتوح كل يوم لـ 2 بعد نص الليل.">
+<meta name="theme-color" content="#2a1a12">
+<meta property="og:title" content="قهوة العمدة — قهوة بلدي في وسط البلد">
+<meta property="og:description" content="قهوة على نار هادية من 1962. اطلب على واتساب أو كلمنا.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a1a12'/%3E%3Cpath d='M8 12h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5z' fill='%23c89243'/%3E%3Cpath d='M21 13h2a2.5 2.5 0 0 1 0 5h-2' stroke='%23c89243' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --cream:#fbf3e6;
+    --cream-2:#f4e7d3;
+    --ink:#2a1a12;
+    --ink-2:#5b4132;
+    --ink-3:#8a6c56;
+    --terra:#b24a2b;
+    --gold:#c89243;
+    --olive:#6b7a4f;
+    --line:rgba(42,26,18,.14);
+    --radius:18px;
+    --shadow:0 10px 30px rgba(42,26,18,.12);
+    --pad:20px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(120% 60% at 50% 0%, #3a2418 0%, #1e130d 55%, #150d09 100%);
+    color:var(--ink);
+    font-family:system-ui,-apple-system,"SF Arabic","Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .site{
+    max-width:520px;
+    margin:0 auto;
+    background:var(--cream);
+    min-height:100vh;
+    padding-bottom:calc(92px + env(safe-area-inset-bottom));
+    overflow:hidden;
+  }
+  @media (min-width:720px){
+    body{padding:28px 0}
+    .site{border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.45);min-height:calc(100vh - 56px)}
+  }
+  a{color:inherit}
+  h1,h2,h3,p{margin:0}
+  .kicker{
+    display:block;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--terra);
+    font-weight:700;
+    margin-bottom:6px;
+  }
+  section{padding:34px var(--pad) 8px}
+  .sec-head{margin-bottom:18px}
+  .sec-head h2{font-size:26px;line-height:1.25;letter-spacing:-.01em}
+  .sec-head p{color:var(--ink-2);font-size:15px;margin-top:6px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:linear-gradient(180deg,#2a1a12 0%,#3d2617 62%,#4a2e1c 100%);color:var(--cream);padding:0}
+  .hero-art{display:block;width:100%;height:auto}
+  .hero-body{padding:0 var(--pad) 26px;margin-top:-6px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand-mark{width:40px;height:40px;flex:none}
+  .brand h1{font-size:31px;line-height:1.15;letter-spacing:-.02em}
+  .brand small{display:block;font-size:12px;color:#d9bfa1;letter-spacing:.16em;margin-top:2px}
+  .tag{font-size:16px;color:#f0dfc9;margin-top:12px;max-width:34ch}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:12.5px;padding:6px 11px;border-radius:999px;
+    background:rgba(251,243,230,.1);border:1px solid rgba(251,243,230,.2);color:#f4e7d3;
+  }
+  .chip svg{width:14px;height:14px;flex:none}
+  .chip.is-open{background:rgba(107,122,79,.24);border-color:rgba(160,180,120,.5);color:#e8f0d8}
+  .cta-row{display:flex;gap:10px;margin-top:20px}
+  .btn{
+    flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:50px;border-radius:14px;border:0;cursor:pointer;
+    font:inherit;font-weight:700;font-size:15px;text-decoration:none;
+    transition:transform .15s ease, filter .15s ease;
+  }
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn:active{transform:translateY(1px)}
+  .btn-wa{background:#1f8a5b;color:#fff;box-shadow:0 8px 20px rgba(31,138,91,.35)}
+  .btn-call{background:rgba(251,243,230,.12);color:var(--cream);border:1px solid rgba(251,243,230,.28);flex:0 0 46%}
+  .hero-foot{display:flex;justify-content:space-between;gap:12px;margin-top:18px;font-size:12.5px;color:#c9ab8a}
+
+  /* ---------- about ---------- */
+  .about{background:var(--cream-2);padding:22px var(--pad);border-block:1px solid var(--line)}
+  .about p{font-size:15px;color:var(--ink-2)}
+  .about strong{color:var(--ink)}
+
+  /* ---------- menu ---------- */
+  .menu-group + .menu-group{margin-top:22px}
+  .menu-group h3{
+    font-size:14px;letter-spacing:.08em;color:var(--terra);
+    display:flex;align-items:center;gap:10px;margin-bottom:10px;
+  }
+  .menu-group h3::after{content:"";flex:1;height:1px;background:var(--line)}
+  .item{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dashed rgba(42,26,18,.1)}
+  .item:last-child{border-bottom:0}
+  .item-name{font-weight:600;font-size:15.5px}
+  .item-note{display:block;font-size:12.5px;color:var(--ink-3);font-weight:400;margin-top:1px}
+  .dots{flex:1;border-bottom:1px dotted rgba(42,26,18,.28);transform:translateY(-4px)}
+  .price{font-weight:700;font-size:15px;white-space:nowrap;color:var(--ink)}
+  .price span{font-size:11px;color:var(--ink-3);font-weight:500}
+  .badge{
+    font-size:10.5px;font-weight:700;color:#7a3a12;background:#f6dcc0;
+    padding:2px 7px;border-radius:999px;margin-inline-start:6px;vertical-align:middle;white-space:nowrap;
+  }
+  .menu-foot{font-size:12.5px;color:var(--ink-3);margin-top:16px}
+
+  /* ---------- hours ---------- */
+  .hours{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .hours-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;font-size:14px;border-bottom:1px solid var(--line)}
+  .hours-row:last-child{border-bottom:0}
+  .hours-row b{font-weight:600;flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .hours-row > span{white-space:nowrap;flex:0 0 auto;color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .hours-row.is-today{background:#fdf6e9;box-shadow:inset 3px 0 0 var(--gold)}
+  .hours-row.is-today b::after{content:"النهاردة";font-size:11px;font-weight:700;color:#7a3a12;background:#f6dcc0;padding:1px 8px;border-radius:999px}
+  .hours-note{font-size:12.5px;color:var(--ink-3);margin-top:12px}
+
+  /* ---------- address ---------- */
+  .addr{display:grid;gap:14px}
+  .addr-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .addr-line{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--ink-2)}
+  .addr-line + .addr-line{margin-top:12px}
+  .addr-line svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--terra)}
+  .addr-line b{color:var(--ink);font-weight:600}
+  .link-btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:12px;
+    background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700;font-size:14.5px;margin-top:4px;
+  }
+  .link-btn svg{width:17px;height:17px}
+
+  /* ---------- photos ---------- */
+  .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px var(--pad) 14px;margin:0 calc(var(--pad) * -1);scrollbar-width:none}
+  .strip::-webkit-scrollbar{display:none}
+  .shot{flex:0 0 78%;scroll-snap-align:start;border-radius:16px;overflow:hidden;background:#241610;box-shadow:var(--shadow)}
+  .shot svg{display:block;width:100%;height:auto}
+  .shot figcaption{padding:10px 13px 12px;font-size:12.5px;color:#e6d2b8;background:#241610}
+  .shot figcaption b{display:block;font-size:13.5px;color:#fbf3e6;font-weight:700;margin-bottom:1px}
+  .strip-hint{font-size:12px;color:var(--ink-3);text-align:center;margin-top:2px}
+
+  /* ---------- footer ---------- */
+  .foot{padding:30px var(--pad) 24px;background:#241610;color:#c9ab8a;font-size:12.5px;margin-top:34px}
+  .foot b{color:#fbf3e6;font-size:14px;display:block;margin-bottom:6px}
+  .foot p + p{margin-top:8px}
+
+  /* ---------- sticky order bar ---------- */
+  .bar{
+    position:fixed;inset-inline:0;bottom:0;z-index:20;
+    display:flex;gap:10px;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));
+    background:rgba(30,19,13,.92);backdrop-filter:blur(10px);border-top:1px solid rgba(251,243,230,.14);
+    max-width:520px;margin:0 auto;
+  }
+  @media (min-width:720px){.bar{border-radius:0 0 26px 26px}}
+  .bar .btn{min-height:48px;font-size:14.5px}
+  .bar .btn-call{flex:0 0 38%}
+
+  /* ---------- motion ---------- */
+  .reveal{opacity:1}
+  html.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s ease, transform .5s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html.js .reveal{opacity:1;transform:none;transition:none}
+    .steam{animation:none !important}
+  }
+  .steam{animation:steam 5.5s ease-in-out infinite;transform-origin:center bottom}
+  .steam:nth-child(2){animation-delay:1.4s}
+  @keyframes steam{0%,100%{opacity:.25;transform:translateY(0) scaleY(.9)}50%{opacity:.6;transform:translateY(-5px) scaleY(1.08)}}
+</style>
+</head>
+<body>
+
+  <main class="site">
+  <!-- ================= hero ================= -->
+  <header class="hero">
+    <svg class="hero-art" viewBox="0 0 520 300" role="img" aria-label="رسمة لكوب قهوة على ترابيزة خشب تحت قوس معماري">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3d2617"/><stop offset="1" stop-color="#5a3720"/>
+        </linearGradient>
+        <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f7ead6"/><stop offset="1" stop-color="#e4cba8"/>
+        </linearGradient>
+        <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#5e3a1f"/>
+        </linearGradient>
+        <radialGradient id="glow" cx="50%" cy="18%" r="55%">
+          <stop offset="0" stop-color="#ffd9a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="520" height="300" fill="url(#sky)"/>
+      <rect width="520" height="300" fill="url(#glow)"/>
+      <!-- arch -->
+      <path d="M150 300V140a110 110 0 0 1 220 0v160z" fill="#2a1a12" opacity=".55"/>
+      <path d="M150 300V140a110 110 0 0 1 220 0v160" fill="none" stroke="#c89243" stroke-opacity=".5" stroke-width="2"/>
+      <path d="M172 300V146a88 88 0 0 1 176 0v154" fill="none" stroke="#c89243" stroke-opacity=".25" stroke-width="1.4"/>
+      <!-- hanging lamp -->
+      <line x1="260" y1="26" x2="260" y2="66" stroke="#c89243" stroke-opacity=".5" stroke-width="1.6"/>
+      <path d="M240 78h40l-7 18h-26z" fill="#c89243" opacity=".85"/>
+      <circle cx="260" cy="104" r="17" fill="#ffd9a0" opacity=".22"/>
+      <!-- table -->
+      <rect y="232" width="520" height="68" fill="url(#table)"/>
+      <rect y="232" width="520" height="3" fill="#a06a3f" opacity=".7"/>
+      <!-- saucer + cup -->
+      <ellipse cx="260" cy="246" rx="86" ry="13" fill="#3a2313" opacity=".45"/>
+      <ellipse cx="260" cy="240" rx="76" ry="11" fill="#f0ddc2"/>
+      <path d="M214 190h92v28a46 46 0 0 1-46 22 46 46 0 0 1-46-22z" fill="url(#cup)"/>
+      <path d="M214 194h92" stroke="#d9bd96" stroke-width="2"/>
+      <ellipse cx="260" cy="190" rx="46" ry="10" fill="#6b3f22"/>
+      <ellipse cx="260" cy="189" rx="38" ry="7" fill="#3d2314"/>
+      <path d="M306 200h12a16 16 0 0 1 0 32h-12" fill="none" stroke="#e4cba8" stroke-width="7" stroke-linecap="round"/>
+      <!-- steam -->
+      <g stroke="#f7ead6" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" fill="none">
+        <path class="steam" d="M240 176c-7-10 6-16 0-26s6-16 0-24"/>
+        <path class="steam" d="M260 172c-7-11 6-17 0-28s6-17 0-25"/>
+        <path class="steam" d="M280 176c-7-10 6-16 0-26s6-16 0-24"/>
+      </g>
+      <!-- beans -->
+      <g fill="#3d2314" opacity=".85">
+        <ellipse cx="118" cy="252" rx="9" ry="6" transform="rotate(-18 118 252)"/>
+        <ellipse cx="140" cy="262" rx="9" ry="6" transform="rotate(12 140 262)"/>
+        <ellipse cx="402" cy="256" rx="9" ry="6" transform="rotate(20 402 256)"/>
+      </g>
+    </svg>
+
+    <div class="hero-body">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="none" stroke="#c89243" stroke-opacity=".7"/>
+          <path d="M13 19h17v9a8 8 0 0 1-8 8h-1a8 8 0 0 1-8-8z" fill="#c89243"/>
+          <path d="M30 21h3a4 4 0 0 1 0 8h-3" fill="none" stroke="#c89243" stroke-width="2.4"/>
+          <path d="M17 14c-1.5-2 1.5-3 0-5M23 14c-1.5-2 1.5-3 0-5" stroke="#e4cba8" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+        </svg>
+        <div>
+          <h1>قهوة العمدة</h1>
+          <small>من 1962 · وسط البلد</small>
+        </div>
+      </div>
+      <p class="tag">قهوة على نار هادية، وفطير طالع من الفرن، وترابيزة تقعد عليها من غير ما حد يستعجلك.</p>
+      <div class="chips">
+        <span class="chip is-open" id="openChip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="openText">مفتوح دلوقتي</span>
+        </span>
+        <span class="chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          شارع شريف
+        </span>
+        <span class="chip">صالة وطرابيزة بره</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-wa" id="waTop" href="#" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4m-3 3.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.6 2 .8 2.5.7 2.9.6.5 0 1.5-.6 1.7-1.2s.2-1.1.2-1.2c-.1-.1-.3-.2-.6-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.2-.5s0-.3-.1-.5l-.6-1.4c-.2-.4-.3-.4-.5-.4z"/></svg>
+          اطلب على واتساب
+        </a>
+        <a class="btn btn-call" href="tel:+201000000000">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 6.2 2 2 0 0 1 6.5 3z"/></svg>
+          كلمنا
+        </a>
+      </div>
+      <div class="hero-foot">
+        <span>مفتوح كل يوم لـ 2 بعد نص الليل</span>
+        <span>الطلبات الخارجية لحد 1:30</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="about reveal">
+    <p><strong>قهوة العمدة</strong> مقهى بلدي في شارع شريف، بنحمّص البن كل يوم الصبح على نار هادية، وبنعمل الفطير في الفرن البلدي قدامك. المكان هادي في النهار وبيزحم بعد المغرب، وده اللي بيخليه مكان الناس اللي بتحب تقعد.</p>
+  </section>
+
+
+  <!-- ================= menu ================= -->
+  <section id="menu">
+    <div class="sec-head reveal">
+      <span class="kicker">المنيو</span>
+      <h2>اللي بنعمله كل يوم</h2>
+      <p>الأسعار بالجنيه المصري. البن محمّص عندنا، والفطير بيتعمل في نفس اليوم.</p>
+    </div>
+
+    <div class="menu-group reveal">
+      <h3>قهوة</h3>
+      <div class="item"><span class="item-name">قهوة تركي<span class="item-note">على الرملة، مظبوط أو زيادة</span></span><span class="badge">الأكثر طلباً</span><span class="dots"></span><span class="price">35 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">إسبريسو دوبل</span><span class="dots"></span><span class="price">45 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">قهوة باللبن</span><span class="dots"></span><span class="price">50 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">قهوة فرنساوي</span><span class="dots"></span><span class="price">55 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">نسكافيه</span><span class="dots"></span><span class="price">45 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">شاي<span class="item-note">كشري، ورق أو فتلة</span></span><span class="dots"></span><span class="price">20 <span>ج.م</span></span></div>
+    </div>
+
+    <div class="menu-group reveal">
+      <h3>مشروبات تانية</h3>
+      <div class="item"><span class="item-name">حلبة</span><span class="dots"></span><span class="price">25 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">سحلب بالمكسرات</span><span class="dots"></span><span class="price">55 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">كركديه</span><span class="dots"></span><span class="price">25 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">عصير مانجو</span><span class="dots"></span><span class="price">65 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">ليمون بالنعناع</span><span class="dots"></span><span class="price">35 <span>ج.م</span></span></div>
+    </div>
+
+    <div class="menu-group reveal">
+      <h3>أكل خفيف</h3>
+      <div class="item"><span class="item-name">فطير مشلتت<span class="item-note">بالسمنة البلدي، سادة أو باللحمة</span></span><span class="badge">الأكثر طلباً</span><span class="dots"></span><span class="price">95 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">ساندويتش جبنة قديمة</span><span class="dots"></span><span class="price">50 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">طعمية<span class="item-note">4 حتت مع طحينة</span></span><span class="dots"></span><span class="price">25 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">كرواسون بالشوكولاتة</span><span class="dots"></span><span class="price">55 <span>ج.م</span></span></div>
+      <div class="item"><span class="item-name">كيكة التمر</span><span class="dots"></span><span class="price">60 <span>ج.م</span></span></div>
+    </div>
+
+    <p class="menu-foot">لو عايز طلب كبير أو صينية للمكتب، كلمنا قبلها بيوم على واتساب.</p>
+  </section>
+
+  <!-- ================= hours ================= -->
+  <section id="hours">
+    <div class="sec-head reveal">
+      <span class="kicker">المواعيد</span>
+      <h2>بنفتح كل يوم</h2>
+    </div>
+    <div class="hours reveal" id="hoursTable">
+      <div class="hours-row" data-days="0,1,2,3,4,6"><b>السبت – الخميس</b><span>8 الصبح لـ 2 بعد نص الليل</span></div>
+      <div class="hours-row" data-days="5"><b>الجمعة</b><span>9 الصبح لـ 2 بعد نص الليل</span></div>
+      <div class="hours-row"><b>المطبخ</b><span>لحد 1:30 بعد نص الليل</span></div>
+      <div class="hours-row"><b>الأعياد</b><span>بنعلنها على واتساب</span></div>
+    </div>
+    <p class="hours-note reveal">آخر طلب قبل القفل بنص ساعة. الطلبات الخارجية بنجهزها في حدود 20 دقيقة.</p>
+  </section>
+
+  <!-- ================= address ================= -->
+  <section id="where">
+    <div class="sec-head reveal">
+      <span class="kicker">العنوان</span>
+      <h2>تلاقينا فين</h2>
+    </div>
+    <div class="addr reveal">
+      <div class="addr-card">
+        <div class="addr-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <div><b>27 شارع شريف، وسط البلد، القاهرة</b><br>الدور الأرضي، خلف سينما ريفولي — أول شارع من ميدان طلعت حرب.</div>
+        </div>
+        <div class="addr-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 6.2 2 2 0 0 1 6.5 3z"/></svg>
+          <div>تليفون الكافيه: <b><span dir="ltr">0100 000 0000</span></b><br>أقرب مترو: محمد نجيب، 6 دقايق مشي.</div>
+        </div>
+        <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=27%20Sherif%20Street%2C%20Downtown%2C%20Cairo" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 20l-5 1V6l5-1 6 2 5-1v15l-5 1-6-2z"/><path d="M9 5v15M15 7v15"/></svg>
+          افتح المكان في خرائط جوجل
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= photos ================= -->
+  <section id="photos">
+    <div class="sec-head reveal">
+      <span class="kicker">الصور</span>
+      <h2>شكل المكان</h2>
+    </div>
+    <div class="strip reveal">
+      <figure class="shot">
+        <svg viewBox="0 0 360 240" role="img" aria-label="رسمة لبار القهوة والمكنة">
+          <defs><linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2e1c"/><stop offset="1" stop-color="#2a1a12"/></linearGradient></defs>
+          <rect width="360" height="240" fill="url(#w1)"/>
+          <rect y="168" width="360" height="72" fill="#7a4a28"/>
+          <rect y="168" width="360" height="4" fill="#c89243" opacity=".55"/>
+          <rect x="46" y="96" width="74" height="72" rx="6" fill="#2f1d13" stroke="#c89243" stroke-opacity=".45"/>
+          <rect x="58" y="108" width="50" height="10" rx="3" fill="#c89243" opacity=".8"/>
+          <rect x="58" y="126" width="30" height="8" rx="3" fill="#c89243" opacity=".45"/>
+          <path d="M150 120h84v40a12 12 0 0 1-12 12h-60a12 12 0 0 1-12-12z" fill="#e4cba8"/>
+          <path d="M234 128h12a12 12 0 0 1 0 24h-12" fill="none" stroke="#e4cba8" stroke-width="6"/>
+          <rect x="150" y="112" width="84" height="10" rx="4" fill="#c89243"/>
+          <g fill="#f7ead6" opacity=".5"><rect x="170" y="86" width="4" height="20" rx="2"/><rect x="186" y="78" width="4" height="28" rx="2"/><rect x="202" y="86" width="4" height="20" rx="2"/></g>
+          <g fill="#c89243" opacity=".85"><rect x="276" y="130" width="16" height="38" rx="4"/><rect x="298" y="140" width="16" height="28" rx="4"/><rect x="320" y="122" width="16" height="46" rx="4"/></g>
+        </svg>
+        <figcaption><b>البار</b>مكنة القهوة على الرملة، والعم بيوزن كل كوب.</figcaption>
+      </figure>
+      <figure class="shot">
+        <svg viewBox="0 0 360 240" role="img" aria-label="رسمة لطرابيزة بكوبين وفطير">
+          <rect width="360" height="240" fill="#3a2418"/>
+          <rect y="150" width="360" height="90" fill="#8a5a34"/>
+          <ellipse cx="180" cy="176" rx="120" ry="16" fill="#3a2313" opacity=".5"/>
+          <ellipse cx="128" cy="150" rx="34" ry="9" fill="#f0ddc2"/>
+          <path d="M104 120h48v18a20 20 0 0 1-20 12h-8a20 20 0 0 1-20-12z" fill="#e4cba8"/>
+          <ellipse cx="128" cy="120" rx="24" ry="6" fill="#6b3f22"/>
+          <ellipse cx="236" cy="152" rx="30" ry="8" fill="#f0ddc2"/>
+          <path d="M214 126h44v16a18 18 0 0 1-18 10h-8a18 18 0 0 1-18-10z" fill="#f7ead6"/>
+          <ellipse cx="236" cy="126" rx="22" ry="5" fill="#8a4b28"/>
+          <ellipse cx="180" cy="196" rx="66" ry="20" fill="#e0b878"/>
+          <ellipse cx="180" cy="192" rx="58" ry="15" fill="#f0cf9a"/>
+          <g fill="#b07a3a" opacity=".8"><circle cx="166" cy="190" r="3"/><circle cx="184" cy="196" r="3"/><circle cx="198" cy="188" r="3"/></g>
+        </svg>
+        <figcaption><b>فطير وكوبين</b>الفطير بيطلع من الفرن ساعة 7 الصبح.</figcaption>
+      </figure>
+      <figure class="shot">
+        <svg viewBox="0 0 360 240" role="img" aria-label="رسمة لواجهة الكافيه بالليل">
+          <rect width="360" height="240" fill="#1b1109"/>
+          <rect x="30" y="70" width="300" height="140" rx="8" fill="#2f1d13"/>
+          <rect x="46" y="86" width="120" height="86" rx="4" fill="#ffcf87" opacity=".85"/>
+          <rect x="182" y="86" width="132" height="86" rx="4" fill="#c89243" opacity=".28"/>
+          <rect x="182" y="86" width="132" height="86" rx="4" fill="none" stroke="#c89243" stroke-opacity=".5"/>
+          <path d="M56 172h100" stroke="#3a2313" stroke-width="6"/>
+          <rect x="60" y="150" width="10" height="22" fill="#3a2313"/>
+          <rect x="140" y="150" width="10" height="22" fill="#3a2313"/>
+          <rect x="120" y="34" width="120" height="30" rx="6" fill="#c89243"/>
+          <text x="180" y="56" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#2a1a12">قهوة العمدة</text>
+          <g fill="#ffcf87" opacity=".35"><circle cx="180" cy="205" r="26"/></g>
+        </svg>
+        <figcaption><b>بالليل</b>الواجهة بتنوّر بعد المغرب، والقعدة بره بتبقى أحلى.</figcaption>
+      </figure>
+    </div>
+    <p class="strip-hint">اسحب بالعرض تشوف باقي الصور</p>
+  </section>
+
+  <!-- ================= footer ================= -->
+  <footer class="foot">
+    <b>قهوة العمدة</b>
+    <p>27 شارع شريف، وسط البلد، القاهرة · <span dir="ltr">0100 000 0000</span></p>
+    <p>مفتوح كل يوم من 8 الصبح لـ 2 بعد نص الليل، والجمعة من 9.</p>
+    <p>الطلب على واتساب أو بالتليفون. مفيش حجز مسبق، والطرابيزات بتيجي وتقعد.</p>
+  </footer>
+</main>
+
+<!-- sticky order bar: the two things a café actually gets orders through -->
+<div class="bar">
+  <a class="btn btn-wa" id="waBar" href="#" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4m-3 3.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.6 2 .8 2.5.7 2.9.6.5 0 1.5-.6 1.7-1.2s.2-1.1.2-1.2c-.1-.1-.3-.2-.6-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.2-.5s0-.3-.1-.5l-.6-1.4c-.2-.4-.3-.4-.5-.4z"/></svg>
+    اطلب على واتساب
+  </a>
+  <a class="btn btn-call" href="tel:+201000000000">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6L16.5 12l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 6.2 2 2 0 0 1 6.5 3z"/></svg>
+    كلمنا
+  </a>
+</div>
+
+<script>
+(function(){
+  // The order button carries a real pre-filled Arabic message, so the owner sees
+  // exactly what the customer wants without asking again.
+  var WA = "https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%85%D9%86+%D9%82%D9%87%D9%88%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9%3A";
+  ['waTop','waBar'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) { el.href = WA; el.target = '_blank'; }
+  });
+
+  // "Open now" is computed from the same hours shown on the page, so the chip can
+  // never say open while the list says closed.
+  var hours = { 5:[9,26], 6:[8,26], 0:[8,26], 1:[8,26], 2:[8,26], 3:[8,26], 4:[8,26] }; // 26 = 2am next day
+  var now = new Date();
+  var day = now.getDay();
+  var mins = now.getHours() * 60 + now.getMinutes();
+  var open = false, closesAt = '';
+  [day, (day + 6) % 7].forEach(function(d){
+    var h = hours[d]; if (!h) return;
+    var start = h[0] * 60, end = h[1] * 60;
+    var m = (d === day) ? mins : mins + 1440;
+    if (m >= start && m < end) { open = true; closesAt = end % 1440 === 0 ? '12 بالليل' : '2 بعد نص الليل'; }
+  });
+  var chip = document.getElementById('openChip'), text = document.getElementById('openText');
+  if (chip && text) {
+    text.textContent = open ? 'مفتوح دلوقتي · لحد ' + closesAt : 'مقفول دلوقتي · بنفتح 8 الصبح';
+    chip.classList.toggle('is-open', open);
+  }
+
+  // Today's row in the hours table gets the gold edge.
+  var rows = document.querySelectorAll('#hoursTable .hours-row[data-days]');
+  for (var i = 0; i < rows.length; i++) {
+    var ds = rows[i].getAttribute('data-days').split(',').map(Number);
+    if (ds.indexOf(day) > -1) rows[i].classList.add('is-today');
+  }
+
+  // Sections fade in as they arrive, and stay put when the visitor prefers less motion.
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (var j = 0; j < items.length; j++) items[j].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    for (var k = 0; k < items.length; k++) io.observe(items[k]);
+  }
+})();
+</script>
+</body>
+</html>
