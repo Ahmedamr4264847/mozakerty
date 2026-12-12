@@ -5017,7 +5017,7 @@ body {
   --file-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 :root:root {
-  --rts-credit: #86cfab;
+
   --rts-lift: color-mix(in srgb, var(--ds-ink) 7%, var(--ds-page));
   --rts-field: color-mix(in srgb, var(--ds-ink) 6%, var(--ds-page));
   --rts-mark: color-mix(in srgb, var(--ds-teal) 15%, transparent);
@@ -5281,17 +5281,6 @@ body {
   font-size: 12px;
   line-height: 1.6;
   color: var(--ds-ink-2);
-}
-.rts-credit {
-  margin: 0 0 10px;
-  padding: 0;
-  font-size: 11.5px;
-  font-weight: 600;
-  line-height: 1.6;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  text-align: center;
-  color: var(--rts-credit);
 }
 .rts-meaning-actions {
   display: flex;
@@ -6630,25 +6619,6 @@ body {
 }
 .rts-carry-choose .rts-carry-head {
   font-size: 14px;
-}
-.rts-dev-footer {
-  max-width: 720px;
-  margin: 18px auto 34px;
-  padding: 0 20px;
-  font-size: 11.5px;
-  line-height: 1.9;
-  text-align: center;
-  color: var(--ds-ink-2);
-  opacity: .78;
-}
-.rts-dev-footer a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.rts-dev-footer a:hover {
-  opacity: 1;
-  color: var(--ds-ink);
 }
 .rts-google {
   position: relative;
@@ -77574,20 +77544,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       return this.state.failed ? this.props.fallback() : this.props.children;
     }
   };
-  function DevFooter() {
-    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rts-dev-footer", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: "\u0644\u0648 \u0639\u0646\u062F\u0643 \u0645\u0634\u0643\u0644\u0647 \u0627\u0648 \u0627\u0633\u062A\u0641\u0633\u0627\u0631 \u0628\u062E\u0635\u0648\u0635 \u0627\u0644\u0635\u0641\u062D\u0647 \u062A\u0648\u0627\u0635\u0644 \u0645\u0639 \u0627\u0644\u0645\u0637\u0648\u0631 " }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: "mailto:ahmedamrhassan38@gmail.com", dir: "ltr", children: "ahmedamrhassan38@gmail.com" })
-    ] });
-  }
   function App() {
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(StoreBoundary, { fallback: () => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(MemoryStore, { render: (s) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(AppInner, { store: s }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(DevFooter, {}),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(AboutMount, {})
     ] }) }), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(HostStore, { render: (s) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(AppInner, { store: s }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(DevFooter, {}),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(AboutMount, {})
     ] }) }) });
   }
@@ -77623,7 +77585,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: onClose }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backspace", "aria-hidden": "true" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "عن الموقع", intro: "الصفحة دي بتعلّمك كلمات الإنجليزي بطريقة تخلّيك تقراها وتسمعها وتستخدمها، مش تحفظ كلمة وترجمتها وخلاص." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "الفكرة", heading: "ليه عملته", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: "أنا طالب في إعدادي وبحضّر نفسي لمنحة. أغلب اللي جربته كان بيطلب اشتراك، أو بيديك كلمة وترجمتها وخلاص. عايز صفحة واحدة تمشي على قايمة كلمات حقيقية، وتخليني أقرا وأسمع، وتعرف أنا عارف إيه بالظبط. من غير إعلانات ومن غير تتبع." }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "المحتوى", heading: "اللي جواه", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Wo, { items: ["خمس مستويات من A1 لـ C1: 5,000 كلمة في 170 يوم", "478 قطعة قصيرة و1,446 سؤال فهم", "27 قاعدة جرامر، كل واحدة بفيديو وامتحان", "مراجعة كل 5 أيام، ومراجعات متباعدة على كلمات من 3 و7 و14 يوم لورا، و8 مراجعات في شاشة أخرى لكل مستوى", "صوت لكل كلمة ولكل قطعة", "امتحانات: تحديد المستوى، نص المستوى، آخر المستوى، وامتحان تراكمي", "كلماتي: تضيف كلماتك، أو تلزق نص من كتابك وتدوس على أي كلمة"] }) }),
@@ -77847,7 +77808,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function ReviewOfferCard({ seg, count, onReview, onSkip }) {
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "\u0645\u0631\u0627\u062C\u0639\u0629 \u0633\u0631\u064A\u0639\u0629 \u0642\u0628\u0644 \u0645\u0627 \u062A\u0628\u062F\u0623\u061F", intro: `\u062A\u062D\u0628 \u062A\u0631\u0627\u062C\u0639 ${count} \u0643\u0644\u0645\u0629 \u0645\u0646 ${seg.label} \u0641\u064A \u0642\u0637\u0639\u0629 \u0642\u0635\u064A\u0631\u0629 \u0648\u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u064A\u0647\u0627\u061F` }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0642\u0628\u0644 \u0645\u0627 \u062A\u0628\u062F\u0623", heading: seg.label, children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-hint", children: "\u0642\u0637\u0639\u0629 \u0642\u0635\u064A\u0631\u0629 \u0645\u0646 \u0643\u0644\u0645\u0627\u062A \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0644\u064A \u0641\u0627\u062A\u060C \u0648\u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u0649 \u0643\u0644\u0645\u0627\u062A\u0647\u0627. \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0644\u064A \u0639\u0644\u0651\u0645\u062A \u0625\u0646\u0643 \u0645\u0634 \u0639\u0627\u0631\u0641\u0647\u0627 \u0628\u062A\u064A\u062C\u064A \u0627\u0644\u0623\u0648\u0644. \u062A\u0642\u062F\u0631 \u062A\u062F\u062E\u0644 \u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0641\u064A \u0623\u064A \u0648\u0642\u062A." }),
@@ -77860,7 +77820,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function ReviewScreen({ seg, words, onDone, onAddWord }) {
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "\u0645\u0631\u0627\u062C\u0639\u0629 \u0633\u0631\u064A\u0639\u0629", intro: `\u0642\u0637\u0639\u0629 \u0645\u0646 \u0643\u0644\u0645\u0627\u062A ${seg.label} \u0648\u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u064A\u0647\u0627. \u062E\u0644\u0635\u0647\u0627 \u0648\u0647\u062A\u062F\u062E\u0644 \u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0639\u0644\u0649 \u0637\u0648\u0644.` }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u0642\u0628\u0644 \u0645\u0627 \u062A\u0628\u062F\u0623", heading: seg.label, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(SegmentReview, { seg, words, onAddWord, onDone }) })
     ] });
@@ -77952,7 +77911,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function LevelIntro({ onNext, audioOff, onAudioToggle }) {
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rts-intro", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("h1", { className: "rts-intro-title", children: "\u0643\u0644\u0645\u0627\u062A \u0623\u0643\u0633\u0641\u0648\u0631\u062F" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rts-intro-lead", children: [
@@ -78084,7 +78042,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     };
     const heading = mode === "choice" ? "\u0627\u062E\u062A\u0627\u0631 \u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u062E\u0648\u0644" : mode === "email" ? "\u0627\u0644\u062F\u062E\u0648\u0644 \u0628\u0627\u0644\u0625\u064A\u0645\u064A\u0644" : mode === "phone" ? "\u0627\u0644\u062F\u062E\u0648\u0644 \u0628\u0631\u0642\u0645 \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644" : "\u0627\u0643\u062A\u0628 \u0627\u0644\u0643\u0648\u062F";
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "\u062A\u0642\u062F\u0651\u0645\u0643 \u0641\u064A \u062D\u0633\u0627\u0628\u0643", intro: "\u0643\u0644 \u0643\u0644\u0645\u0629 \u062A\u062E\u0644\u0635\u0647\u0627 \u0628\u062A\u062A\u062D\u0641\u0638 \u0641\u064A \u062D\u0633\u0627\u0628\u0643\u060C \u0648\u062A\u0644\u0627\u0642\u064A \u062A\u0642\u062F\u0645\u0643 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0644\u0648 \u0641\u062A\u062D\u062A \u0627\u0644\u0635\u0641\u062D\u0629 \u0645\u0646 \u0623\u064A \u062C\u0647\u0627\u0632 \u062A\u0627\u0646\u064A." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u062D\u0633\u0627\u0628\u0643", heading, children: [
         mode === "choice" && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
@@ -78160,7 +78117,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function CheckingCard() {
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u062D\u0633\u0627\u0628\u0643", heading: "\u0628\u0646\u062C\u0647\u0651\u0632 \u062D\u0633\u0627\u0628\u0643", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-hint", role: "status", children: "\u0644\u062D\u0638\u0629 \u0648\u0627\u062D\u062F\u0629 \u0648\u0628\u0646\u0641\u062A\u062D \u062A\u0642\u062F\u0645\u0643..." }) })
     ] });
   }
@@ -78345,7 +78301,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     };
     if (!pick) return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: onBack }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: `\u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0649 \u0645\u0633\u062A\u0648\u0649 ${lvlName(level)}`, intro: "\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0644\u064A \u0639\u0627\u064A\u0632 \u062A\u0631\u0627\u062C\u0639\u0647. \u0643\u0644 \u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0649 \u0646\u0635 \u0648\u0627\u062D\u062F \u0628\u0633: \u0643\u0644\u0645\u0627\u062A\u0647 \u0623\u0648 \u062C\u0631\u0627\u0645\u0631\u0647\u060C \u0645\u0634 \u062E\u0644\u064A\u0637 \u0628\u064A\u0646 \u0627\u0644\u0646\u0635\u064A\u0646. \u0643\u0644 \u0648\u0627\u062D\u062F\u0629 \u0628\u062A\u0628\u062F\u0623 \u0628\u0645\u0631\u0627\u062C\u0639\u0629 \u0642\u0635\u064A\u0631\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0627\u062F\u0629 \u0646\u0641\u0633\u0647\u0627\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0627\u0645\u062A\u062D\u0627\u0646." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0627\u0644\u0645\u0633\u062A\u0648\u0649", heading: "\u0627\u062E\u062A\u0627\u0631 \u0646\u0648\u0639 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", children: [
         [1, 2].map((part) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rts-level-actions", children: [
@@ -78364,7 +78319,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const shown = pick.what === "words" ? pick.quick ? words.slice(0, 20) : words : rules;
     if (stage === "review") return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: back }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title, intro: pick.what === "words" ? `\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0646\u0635 ${pick.part === 1 ? "\u0627\u0644\u0623\u0648\u0644" : "\u0627\u0644\u062A\u0627\u0646\u064A"} \u0645\u0646 ${lvlName(level)}\u060C \u0645\u0646 \u063A\u064A\u0631 \u0623\u064A \u0643\u0644\u0645\u0629 \u0645\u0646 \u0627\u0644\u0646\u0635 ${pick.part === 1 ? "\u0627\u0644\u062A\u0627\u0646\u064A" : "\u0627\u0644\u0623\u0648\u0644"}. \u0627\u0642\u0631\u0627\u0647\u0627 \u0645\u0631\u0629\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0645\u062A\u062D\u0627\u0646 \u0639\u0644\u064A\u0647\u0627.` : `\u0642\u0648\u0627\u0639\u062F \u0627\u0644\u0646\u0635 ${pick.part === 1 ? "\u0627\u0644\u0623\u0648\u0644" : "\u0627\u0644\u062A\u0627\u0646\u064A"} \u0645\u0646 ${lvlName(level)} \u0628\u0633\u060C \u0645\u0646 \u063A\u064A\u0631 \u0642\u0648\u0627\u0639\u062F \u0627\u0644\u0646\u0635 ${pick.part === 1 ? "\u0627\u0644\u062A\u0627\u0646\u064A" : "\u0627\u0644\u0623\u0648\u0644"}. \u0627\u0642\u0631\u0627\u0647\u0627 \u0645\u0631\u0629\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0645\u062A\u062D\u0627\u0646 \u0639\u0644\u064A\u0647\u0627.` }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", heading: pick.what === "words" ? `${shown.length} \u0643\u0644\u0645\u0629` : `${rules.length} \u0642\u0627\u0639\u062F\u0629`, children: [
         pick.what === "words" ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ul", { className: "rts-other-list", children: shown.map((w2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("li", { children: [
@@ -78388,7 +78342,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
     if (qs.length === 0) return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: back }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title, intro: "\u0645\u0641\u064A\u0634 \u0623\u0633\u0626\u0644\u0629 \u062C\u0627\u0647\u0632\u0629 \u0639\u0644\u0649 \u0627\u0644\u062C\u0632\u0621 \u062F\u0647 \u0644\u0633\u0647." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646", heading: "\u0645\u0641\u064A\u0634 \u0623\u0633\u0626\u0644\u0629", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-hint", children: "\u0627\u0644\u062C\u0632\u0621 \u062F\u0647 \u0644\u0633\u0647 \u0645\u0646 \u063A\u064A\u0631 \u0623\u0633\u0626\u0644\u0629. \u062C\u0631\u0651\u0628 \u0646\u0648\u0639 \u062A\u0627\u0646\u064A \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }) })
     ] });
@@ -78398,7 +78351,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       const pct = Math.round(right / qs.length * 100);
       return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: back }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title, intro: "\u0627\u0644\u0646\u062A\u064A\u062C\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0645\u0646\u0647\u0627 \u0627\u062A\u062D\u0641\u0638\u062A \u0641\u064A \u062A\u0642\u062F\u0645\u0643." }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0627\u0644\u0646\u062A\u064A\u062C\u0629", heading: `${pct}%`, children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rts-hint", children: [
@@ -78417,7 +78369,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: back }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rts-exam", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rts-exam-head", children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rts-exam-title", children: title }),
@@ -78454,18 +78405,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const rules = rulesOf(level);
     const open = openId ? ruleById(openId) : null;
     if (open && exam) return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: level, heading: "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(GrammarExamBody, { rule: open, onBack: () => setExam(false) }) })
     ] });
     if (open) return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: () => setOpenId(null) }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: open.title, intro: open.intro }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: level, heading: "\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0641\u064A\u062F\u064A\u0648", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(GrammarRuleBlock, { rule: open, onExam: () => setExam(true) }) })
     ] });
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: onBack }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "\u062C\u0631\u0627\u0645\u0631 " + lvlName(level), intro: "\u0643\u0644 \u0642\u0648\u0627\u0639\u062F \u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u062F\u0647 \u0641\u064A \u0645\u0643\u0627\u0646 \u0648\u0627\u062D\u062F\u060C \u0628\u0646\u0641\u0633 \u062A\u0631\u062A\u064A\u0628 \u0627\u0644\u0623\u064A\u0627\u0645. \u0627\u0644\u0642\u0627\u0639\u062F\u0629 \u0628\u062A\u0638\u0647\u0631 \u0643\u0645\u0627\u0646 \u0628\u064A\u0646 \u0627\u0644\u0623\u064A\u0627\u0645 \u0641\u064A \u0645\u0643\u0627\u0646\u0647\u0627 \u062C\u0648\u0647 \u0627\u0644\u0645\u0633\u062A\u0648\u0649." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u0627\u0644\u0642\u0648\u0627\u0639\u062F", heading: "\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0642\u0627\u0639\u062F\u0629", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-gr-topics", children: rules.map((r) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: `rts-gr-topic${r.ready ? " is-ready" : ""}`, children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rts-gr-name", children: r.title }),
@@ -78533,14 +78481,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       }
     );
     if (testing) return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "\u0627\u062E\u062A\u0628\u0627\u0631 \u0627\u0644\u0645\u0633\u062A\u0648\u0649", intro: `${TEST_Q.length} \u0633\u0624\u0627\u0644 \u0645\u0639\u0646\u0649\u060C \u0645\u0646 \u0643\u0644 \u0627\u0644\u0645\u0633\u062A\u0648\u064A\u0627\u062A\u060C \u062D\u0648\u0627\u0644\u064A 3 \u062F\u0642\u0627\u064A\u0642. \u0627\u0644\u0646\u062A\u064A\u062C\u0629 \u062A\u0642\u062A\u0631\u062D \u0645\u0633\u062A\u0648\u0649 \u0648\u062A\u0642\u062F\u0631 \u062A\u063A\u064A\u0651\u0631\u0647\u0627.` }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631", heading: "\u0627\u062E\u062A\u0627\u0631 \u0645\u0639\u0646\u0649 \u0627\u0644\u0643\u0644\u0645\u0629", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(LevelTest, { onBack: () => setTesting(false), onDone: (l2, mid) => pick(l2, mid ? midDay(l2) : 1) }) })
     ] });
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: () => setIntro(true) }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backspace", "aria-hidden": "true" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: "\u0645\u0630\u0627\u0643\u0631\u062A\u064A: \u0643\u0644\u0645\u0627\u062A \u0623\u0643\u0633\u0641\u0648\u0631\u062F \u0639\u0644\u0649 \u0645\u0633\u062A\u0648\u0627\u0643", intro: "\u0643\u0644 \u0645\u0633\u062A\u0648\u0649 \u0644\u0648\u062D\u062F\u0647: \u0643\u0644\u0645\u0627\u062A\u0647 \u0645\u0646 \u0642\u0627\u0626\u0645\u062A\u0647 \u0628\u0633\u060C \u0648\u0623\u064A\u0627\u0645\u0647 \u0648\u062E\u0637\u062A\u0647. \u0627\u062E\u062A\u0627\u0631 \u0645\u0633\u062A\u0648\u0627\u0643 \u0623\u0648 \u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u0627\u0644\u0623\u0648\u0644." }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: "\u0623\u0648\u0644 \u062E\u0637\u0648\u0629", heading: "\u0627\u062E\u062A\u0627\u0631 \u0645\u0633\u062A\u0648\u0627\u0643", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-hint", children: "\u0643\u0644 \u0645\u0633\u062A\u0648\u0649 \u0644\u0647 \u0623\u064A\u0627\u0645\u0647 \u0648\u0643\u0644\u0645\u0627\u062A\u0647 \u0644\u0648\u062D\u062F\u0647\u060C \u0648\u062A\u0642\u062F\u0645\u0643 \u0645\u062D\u0641\u0648\u0638 \u0644\u0643\u0644 \u0645\u0633\u062A\u0648\u0649 \u0639\u0644\u0649 \u062D\u062F\u0629. \u0644\u0648 \u0645\u0634 \u0645\u062A\u0623\u0643\u062F\u060C \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0628\u064A\u062F\u064A\u0643 \u0627\u0642\u062A\u0631\u0627\u062D \u0641\u064A 3 \u062F\u0642\u0627\u064A\u0642." }),
@@ -78951,7 +78897,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(BackButton, { onClick: goBack }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rts-backspace", "aria-hidden": "true" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rts-credit", dir: "ltr", children: "Made by Ahmed Amr" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
         Fo,
         {
