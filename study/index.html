@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كلمات أكسفورد</title>
+<meta name="description" content="تطبيق كلمات أكسفورد: مستويات A2 وB1 وB2 بالصوت، يعمل من غير إنترنت ومن غير إعلانات.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c211d'/%3E%3Cpath d='M32 10l5.6 13.4L51 26l-9.8 9.7 2.2 14.3L32 43.4 20.6 50l2.2-14.3L13 26l13.4-2.6z' fill='%23e0bd7d'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0f1512;
+    --bg-2: #161f1b;
+    --card: #1a2420;
+    --ink: #f2efe6;
+    --ink-2: #a8b3ad;
+    --line: #2a3730;
+    --gold: #7fc9b0;
+    --gold-deep: #5fae96;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, #1b4a3d 0%, rgba(27,74,61,0) 60%),
+      linear-gradient(160deg, #16211c 0%, var(--bg) 70%);
+    color: var(--ink);
+    font-family: "Segoe UI", "Noto Naskh Arabic", "Traditional Arabic", system-ui, -apple-system, Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    width: 100%;
+    max-width: 520px;
+    background: linear-gradient(180deg, var(--card) 0%, #131b17 100%);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 34px 26px 26px;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -28px rgba(0,0,0,.95);
+  }
+  .mark {
+    width: 96px; height: 96px;
+    margin: 0 auto 20px;
+    display: grid; place-items: center;
+    border-radius: 24px;
+    background: linear-gradient(150deg, #24594a 0%, #12241e 100%);
+    border: 1px solid #2f5a4b;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 14px 28px -18px #000;
+  }
+  .mark svg { width: 58px; height: 58px; display: block; }
+  h1 {
+    margin: 0 0 10px;
+    font-size: 34px;
+    line-height: 1.35;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: #f7f2e4;
+    font-family: "Noto Naskh Arabic", "Traditional Arabic", "Segoe UI", serif;
+  }
+  .version {
+    display: inline-block;
+    margin: 0 0 18px;
+    padding: 4px 12px;
+    font-size: 13px;
+    color: var(--gold);
+    border: 1px solid #3a4b3f;
+    border-radius: 999px;
+    background: rgba(127,201,176,.08);
+    font-variant-numeric: tabular-nums;
+  }
+  .pitch {
+    margin: 0 0 26px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--ink-2);
+  }
+  .pitch b { color: var(--ink); font-weight: 600; }
+  a.dl {
+    display: block;
+    width: 100%;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, var(--gold) 0%, var(--gold-deep) 100%);
+    color: #08130f;
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid #a6ddc9;
+    box-shadow: 0 10px 24px -14px rgba(127,201,176,.85), inset 0 1px 0 rgba(255,255,255,.35);
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+  a.dl:hover { transform: translateY(-1px); box-shadow: 0 14px 28px -14px rgba(127,201,176,.9), inset 0 1px 0 rgba(255,255,255,.4); }
+  a.dl:active { transform: translateY(0); }
+  a.dl:focus-visible { outline: 2px solid #f7f2e4; outline-offset: 3px; }
+  .meta {
+    margin: 14px 0 0;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #8b9a92;
+  }
+  .meta .dot { color: #38514a; padding: 0 6px; }
+  .note {
+    margin: 18px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    line-height: 1.9;
+    color: #8b9a92;
+  }
+  .note b { color: var(--ink-2); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 64 64" role="img">
+      <rect x="12" y="18" width="40" height="7" rx="3" fill="#7fc9b0"/><rect x="9" y="29" width="46" height="7" rx="3" fill="#f2efe6"/><rect x="12" y="40" width="34" height="7" rx="3" fill="#7fc9b0"/>
+    </svg>
+  </div>
+
+  <h1>كلمات أكسفورد</h1>
+  <p class="version">الإصدار 1.0</p>
+
+  <p class="pitch">تلات مستويات: A2 وB1 وB2 — 2,800 كلمة و286 قطعة، بالصوت كله. <b>يعمل من غير إنترنت</b> ومن غير إعلانات.</p>
+
+  <a class="dl" href="study-1.0.apk" download>تنزيل التطبيق</a>
+
+  <p class="meta">
+    حجم الملف 49.4 ميجابايت (51,758,009 بايت)<span class="dot">•</span>أندرويد
+  </p>
+
+  <p class="note">
+    <b>لو نزّلت نسخة أحدث، بيتثبت فوق القديمة</b> وبتفضل محفوظة: تقدمك في كل مستوى وكلماتك اللي ضفتها.
+  </p>
+</main>
+</body>
+</html>
